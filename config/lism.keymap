@@ -12,7 +12,7 @@
     require-prior-idle-ms = <150>;
 };
 
-&lt { quick-tap-ms = <0>; };
+&lt { tapping-term-ms = <120>; quick-tap-ms = <0>; };
 
 / {
     combos {
@@ -21,31 +21,37 @@
         jp_LANG1 {
             bindings = <&kp LANG1>;
             key-positions = <6 7>;
+            timeout-ms = <35>;
         };
 
         en_LANG2 {
             bindings = <&kp LANG2>;
             key-positions = <2 3>;
+            timeout-ms = <35>;
         };
 
         tab {
             bindings = <&kp TAB>;
-            key-positions = <12 13>;
+                        key-positions = <12 13>;
+            timeout-ms = <35>;
         };
 
         shift_tab {
             bindings = <&kp LS(TAB)>;
-            key-positions = <11 12>;
+                        key-positions = <11 12>;
+            timeout-ms = <35>;
         };
 
         double_quotation {
             bindings = <&kp DOUBLE_QUOTES>;
             key-positions = <20 21>;
+            timeout-ms = <35>;
         };
 
         eq {
             bindings = <&kp EQUAL>;
-            key-positions = <24 25>;
+                        key-positions = <24 25>;
+            timeout-ms = <35>;
         };
     };
 
@@ -103,7 +109,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HT_CMDSHIFT_LEFT";
             #binding-cells = <2>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <120>;
             bindings = <&cmd_shift_latch &tap_left>;
         };
 
@@ -111,7 +117,7 @@
             compatible = "zmk,behavior-hold-tap";
             label = "HT_CMDOPT_5";
             #binding-cells = <2>;
-            tapping-term-ms = <200>;
+            tapping-term-ms = <120>;
             bindings = <&cmd_opt_latch &tap_5>;
         };
     };
